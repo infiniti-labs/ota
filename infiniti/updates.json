@@ -1,27 +1,27 @@
 [
   {
-    "datetime": 1798620092,
+    "datetime": 1798623473,
     "version": "17.2",
     "files": [
       {
-        "filename": "PixelOS_infiniti-17.2-20261230-0841.zip",
-        "sha256": "1051c242e86c5731906ee4d79c4d9beef20ed29571b0f7b42a71b57f5831abe9",
-        "size": 3396645844,
-        "url": "https://downloads.kakatkarakshay.dev/PixelOS_infiniti-17.2-20261230-0841.zip",
+        "filename": "PixelOS_infiniti-17.2-20261230-0937.zip",
+        "sha256": "cc18b3053e9eb9754570989d2135914b90b80035eb9f62f95d126f04ee64f0e3",
+        "size": 3404876104,
+        "url": "https://downloads.kakatkarakshay.dev/PixelOS_infiniti-17.2-20261230-0937.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:5027:54510,payload.bin:5027:3396637687,payload_properties.txt:3396642772:155,apex_info.pb:2372:1545,care_map.pb:3964:1016,metadata:69:706,metadata.pb:843:1481"
+        "ota_property_files": "payload_metadata.bin:5027:54569,payload.bin:5027:3404867947,payload_properties.txt:3404873032:155,apex_info.pb:2372:1545,care_map.pb:3964:1016,metadata:69:706,metadata.pb:843:1481"
       }
     ],
     "incremental": [
       {
-        "filename": "incremental_infiniti_20261230_0816_to_20261230_0841.zip",
-        "sha256": "e6a88e9e5ae205253691845a3e919acc2ca8be6ac07cec5252f16f6d75d27593",
-        "size": 18634615,
-        "url": "https://downloads.kakatkarakshay.dev/incremental_infiniti_20261230_0816_to_20261230_0841.zip",
+        "filename": "incremental_infiniti_20261230_0841_to_20261230_0937.zip",
+        "sha256": "78565942221222d8cc9b42d05f8aca91d6bd967ebed82a2e0c4366a7a861ebbf",
+        "size": 20202153,
+        "url": "https://downloads.kakatkarakshay.dev/incremental_infiniti_20261230_0841_to_20261230_0937.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:6343:5105457,payload.bin:6343:18625142,payload_properties.txt:18631543:155,apex_info.pb:3456:1777,care_map.pb:5280:1016,metadata:69:827,metadata.pb:964:2444"
+        "ota_property_files": "payload_metadata.bin:6343:2262962,payload.bin:6343:20192680,payload_properties.txt:20199081:155,apex_info.pb:3456:1777,care_map.pb:5280:1016,metadata:69:827,metadata.pb:964:2444"
       }
     ]
   }
